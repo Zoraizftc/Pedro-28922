@@ -19,12 +19,12 @@ public class BiobuzzBangBangAuto1 extends LinearOpMode {
     // Shoot: shoot(seconds) - spins up with bang-bang, opens blocker at speed, feeds for that long
     // Wait:  pause(seconds)
     private void runAuto() {
-        forwardInches(FIRST_FORWARD_INCHES);
+        forwardInches(20);
         shoot(3.0);
         turnLeftDegrees(90);
-        forwardInches(10);
-        turnRightDegrees(90);
         forwardInches(20);
+        turnRightDegrees(90);
+        forwardInches(65);
     }
     // ====================================================
 
@@ -33,7 +33,7 @@ public class BiobuzzBangBangAuto1 extends LinearOpMode {
     static final double TURN_POWER = 0.4;             // power used for all degree turns
     static final double SECONDS_PER_INCH = 0.06;      // time to drive 1 inch at DRIVE_POWER
     static final double SECONDS_PER_DEGREE = 0.010;   // time to turn 1 degree at TURN_POWER
-    static final double FIRST_FORWARD_INCHES = 12;    // first move, before shooting
+    static final double FIRST_FORWARD_INCHES = 20;    // first move, before shooting
 
     // ======================= SETTINGS (same as BiobuzzShooterTeleop) =======================
     // Shooter (ticks per second, read from the encoders)
